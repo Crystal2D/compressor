@@ -53,7 +53,7 @@ async function main ()
     await FS.mkdir("output/js");
 
     const Application = await FS.readFile(`${inputPath}/js/Application.js`, "utf8");
-    const Window = await FS.readFile(`${inputPath}/js/Window.js`, "utf8");
+    const Window = await FS.readFile(`${inputPath}/js/GameWindow.js`, "utf8");
     const CrystalEngine = await FS.readFile(`${inputPath}/js/CrystalEngine.js`, "utf8");
     const mainScript = await FS.readFile(`${inputPath}/js/main.js`, "utf8");
 

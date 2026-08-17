@@ -98,7 +98,7 @@ async function main ()
 
         if (!dataFiles[i].endsWith(".json"))
         {
-            await FS.copyFile(`${inputPath}/data/${dataFiles[i]}`, `output/data/${dataFiles[i]}`);
+            await FS.cp(`${inputPath}/data/${dataFiles[i]}`, `output/data/${dataFiles[i]}`, { recursive: true });
 
             continue;
         }

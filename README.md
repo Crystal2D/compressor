@@ -23,4 +23,4 @@ node main.js "<project-path>"
 - Your project lmao
 
 <br>
-Version 1.5f
+Version 1.6f

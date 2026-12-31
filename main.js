@@ -87,10 +87,7 @@ async function main ()
 
     const libs = ["Crystal.Core"];
     const scripts = [];
-    const shaders = [
-        "vertex",
-        "fragment"
-    ];
+    const shaders = ["unlit"];
 
     for (let i = 0; i < dataFiles.length; i++)
     {
